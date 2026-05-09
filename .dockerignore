@@ -1,0 +1,35 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.venv
+.env
+
+# Data (raw data is not needed in the container)
+data/raw/
+flight data.csv
+
+# Development files
+notebooks/
+*.ipynb
+*.md
+*.pdf
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+# MLflow runs (not needed in container)
+mlruns/
+
+# Docker
+Dockerfile
+.dockerignore
+
+# UV lock (included via pyproject.toml sync)
+# uv.lock is needed for --frozen install

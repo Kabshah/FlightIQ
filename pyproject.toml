@@ -1,0 +1,26 @@
+[project]
+name = "etl-flight"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.136.1",
+    "joblib>=1.5.3",
+    "jupyter>=1.1.1",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.9",
+    "mlflow>=3.12.0",
+    "numpy>=2.4.4",
+    "pandas>=2.3.3",
+    "psycopg2-binary>=2.9.12",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+    "scikit-learn>=1.8.0",
+    "seaborn>=0.13.2",
+    "sqlalchemy>=2.0.49",
+    "uvicorn>=0.46.0",
+    "shap>=0.46.0",
+    "numba>=0.58.0",
+    "xgboost>=3.2.0",
+]

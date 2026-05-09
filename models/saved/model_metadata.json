@@ -1,0 +1,22 @@
+{
+  "feature_columns": [
+    "Month",
+    "DayOfWeek",
+    "DepDelay",
+    "Distance",
+    "is_weekend",
+    "distance_bucket_encoded",
+    "airline_encoded",
+    "origin_encoded",
+    "dest_encoded",
+    "route_frequency",
+    "airline_delay_rate"
+  ],
+  "best_classifier": "XGBoost",
+  "best_regressor": "LightGBM Regressor",
+  "clf_roc_auc": 0.9416553197040247,
+  "clf_f1": 0.7762508229098091,
+  "reg_r2": 0.9241081371684229,
+  "reg_mae": 10.448861917536362,
+  "seed": 42
+}
